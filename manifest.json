@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Productivity & Screen Time Engine",
+  "version": "1.0.0",
+  "description": "Premium 100% manual control screen time classifier and engine.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "idle",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "Smart Productivity Engine"
+  },
+  "options_ui": {
+    "page": "src/dashboard/dashboard.html",
+    "open_in_tab": true
+  }
+}
